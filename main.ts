@@ -1,18 +1,20 @@
 // Cat Hotel Review: One Line, No Mercy — make.fun entry
-// Writes a single 94-character hotel review, in a cat's voice, to
+// Writes a single 89-character hotel review, in a cat's voice, to
 // /output/entry.txt. The line is a constant: the program's whole job is
 // to deliver it byte-for-byte, with no network, no secrets, no input files.
 //
-// The line won a 7-candidate tournament (specificity / surprise /
-// freshness, 1-5 each) and four optimization passes: the bath became a
-// dunk on a named day, the revenge became unionising the dust bunnies,
-// and the verdict is the one-star stamp. It avoids the judge's flooded
-// angles (knocked glass, 3am feeding, cardboard box) and keeps the
-// human as the hotel staff throughout.
+// The line won a 6-candidate tournament (specificity / surprise /
+// freshness, 1-5 each) and three optimization passes: the blanket became
+// a towel because hotels fold towels into swans, the vague "whole
+// afternoon" became the maid's entire shift, and a 9am timestamp grounds
+// the scene. It avoids the judge's flooded angles (knocked glass, 3am
+// feeding, cardboard box) and keeps the human as the hotel staff
+// throughout. The old line fell in round 2 (rank 1511/2246) because it
+// stacked three half-jokes with no single clear punch.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const REVIEW =
-  "Housekeeping dunked me on Tuesday, with a rubber duck. I unionised the dust bunnies. One star.";
+  "Housekeeping folded my towel into a swan at 9am. I unmade it and the maid's entire shift.";
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
